@@ -1,0 +1,56 @@
+# ===== Flutter 构建产物 =====
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub/
+**/pubspec.lock
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# ===== iOS =====
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Runner.xcworkspace/xcshareddata/
+**/*.ipa
+
+# ===== macOS =====
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/Generated.xcconfig
+**/macos/Runner.xcworkspace/xcshareddata/
+
+# ===== Android =====
+**/android/.gradle/
+**/android/app/build/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/local.properties
+**/android/key.properties
+**/*.apk
+**/*.aab
+**/*.jks
+**/*.keystore
+
+# ===== IDE =====
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# ===== 系统 =====
+**/.DS_Store
+**/Thumbs.db
+
+# ===== 构建脚本 =====
+create_projects.sh
+build_all.sh
+
+.metadata
+test/
+*.lock
+*.xcworkspace
+*.xcodeproj/xcuserdata/
